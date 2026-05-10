@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>祝林阿萍母亲节快乐！</title>
+<!-- WeChat / Open Graph 分享 -->
+<meta property="og:title" content="🌷 祝林阿萍母亲节快乐！">
+<meta property="og:description" content="您用温柔撑起一片天，用爱照亮我们的路。母亲节快乐！">
+<meta property="og:type" content="website">
+<meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23ff6b9d'/%3E%3Cstop offset='100%25' style='stop-color:%23f8a5c2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='400' fill='url(%23g)'/%3E%3Ctext x='200' y='140' font-size='60' text-anchor='middle' fill='white'%3E🌷%3C/text%3E%3Ctext x='200' y='220' font-size='28' text-anchor='middle' fill='white' font-family='sans-serif'%3E祝林阿萍%3C/text%3E%3Ctext x='200' y='270' font-size='28' text-anchor='middle' fill='white' font-family='sans-serif'%3E母亲节快乐！%3C/text%3E%3Ctext x='200' y='340' font-size='50' text-anchor='middle'%3E🌸💕🌷%3C/text%3E%3C/svg%3E">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 100vw; height: 100vh; overflow: hidden;
+    background: linear-gradient(135deg, #ff6b9d 0%, #c44569 25%, #f8a5c2 50%, #f78fb3 75%, #ff6b9d 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    font-family: 'Microsoft YaHei', 'PingFang SC', sans-serif;
+    position: relative;
+  }
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .greeting {
+    color: #fff; text-align: center; z-index: 10;
+    animation: fadeInUp 2s ease forwards;
+    opacity: 0;
+  }
+  @keyframes fadeInUp {
+    0% { opacity: 0; transform: translateY(60px) scale(0.8); }
+    100% { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .greeting h1 {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    text-shadow: 0 4px 20px rgba(0,0,0,0.3), 0 0 60px rgba(255,255,255,0.3);
+    letter-spacing: 0.1em; margin-bottom: 20px;
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+  }
+  .greeting p {
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    opacity: 0.9; margin-top: 10px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    line-height: 1.8;
+  }
+  .emoji-row {
+    font-size: clamp(2rem, 6vw, 4rem); margin-top: 30px;
+    animation: bounce 1.5s ease-in-out infinite;
+  }
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+
+  /* Confetti */
+  .confetti {
+    position: fixed; top: -10px; z-index: 5;
+    width: 10px; height: 10px; border-radius: 2px;
+    animation: fall linear infinite;
+  }
+  @keyframes fall {
+    0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(110vh) rotate(720deg); opacity: 0.3; }
+  }
+
+  /* Hearts floating */
+  .heart {
+    position: fixed; z-index: 4; font-size: 30px;
+    animation: floatUp linear infinite;
+    pointer-events: none;
+  }
+  @keyframes floatUp {
+    0% { transform: translateY(100vh) rotate(0deg) scale(0.5); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 0.8; }
+    100% { transform: translateY(-10vh) rotate(360deg) scale(1.2); opacity: 0; }
+  }
+
+  /* Flowers */
+  .flower {
+    position: fixed; z-index: 3; font-size: 24px;
+    animation: floatAround 15s ease-in-out infinite;
+    pointer-events: none; opacity: 0.7;
+  }
+  @keyframes floatAround {
+    0% { transform: translate(0, 0) rotate(0deg); }
+    25% { transform: translate(30px, -40px) rotate(90deg); }
+    50% { transform: translate(-20px, -80px) rotate(180deg); }
+    75% { transform: translate(40px, -30px) rotate(270deg); }
+    100% { transform: translate(0, 0) rotate(360deg); }
+  }
+
+  /* Sparkle overlay */
+  .sparkle {
+    position: fixed; z-index: 6; pointer-events: none;
+    width: 6px; height: 6px; border-radius: 50%;
+    background: #fff;
+    animation: sparkle 2s ease-in-out infinite;
+  }
+  @keyframes sparkle {
+    0%, 100% { opacity: 0; transform: scale(0); }
+    50% { opacity: 1; transform: scale(1); }
+  }
+
+  /* Music button */
+  .music-btn {
+    position: fixed; bottom: 30px; right: 30px; z-index: 20;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: rgba(255,255,255,0.25); border: 2px solid rgba(255,255,255,0.5);
+    color: #fff; font-size: 24px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    animation: musicPulse 2s ease-in-out infinite;
+  }
+  .music-btn:hover { background: rgba(255,255,255,0.4); transform: scale(1.1); }
+  @keyframes musicPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,0.4); }
+    50% { box-shadow: 0 0 0 12px rgba(255,255,255,0); }
+  }
+  .music-btn.playing::after {
+    content: ''; position: absolute;
+    width: 64px; height: 64px; border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.6);
+    animation: ripple 1.5s ease-out infinite;
+  }
+  @keyframes ripple {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(1.5); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="greeting">
+  <h1>🌷 祝林阿萍 🌷</h1>
+  <h1>母亲节快乐！</h1>
+  <p>您用温柔撑起一片天<br>用爱照亮我们的路<br>谢谢您，最亲爱的妈妈 💕</p>
+  <div class="emoji-row">🌸🌺🌻🌹💐🌷💖</div>
+</div>
+
+<button class="music-btn" id="musicBtn" title="点击播放音乐">🎵</button>
+
+<script>
+// === Confetti (less, softer) ===
+function createConfetti() {
+  const colors = ['#ffb6c1','#f8a5c2','#ffd32a','#ff9ff3','#fff0f5','#ffe4e1','#ffc0cb'];
+  for (let i = 0; i < 40; i++) {
+    const el = document.createElement('div');
+    el.className = 'confetti';
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.width = (Math.random() * 6 + 4) + 'px';
+    el.style.height = (Math.random() * 6 + 4) + 'px';
+    el.style.background = colors[Math.floor(Math.random() * colors.length)];
+    el.style.animationDuration = (Math.random() * 4 + 6) + 's';
+    el.style.animationDelay = (Math.random() * 5) + 's';
+    el.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+    el.style.opacity = '0.7';
+    document.body.appendChild(el);
+  }
+}
+
+// === Hearts ===
+function createHearts() {
+  const hearts = ['❤️','💖','💝','💕','💗','🩷'];
+  for (let i = 0; i < 12; i++) {
+    const el = document.createElement('div');
+    el.className = 'heart';
+    el.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.fontSize = (Math.random() * 15 + 16) + 'px';
+    el.style.animationDuration = (Math.random() * 8 + 12) + 's';
+    el.style.animationDelay = (Math.random() * 8) + 's';
+    document.body.appendChild(el);
+  }
+}
+
+// === Flowers ===
+function createFlowers() {
+  const flowers = ['🌸','🌺','🌻','🌹','🌷','💐','🌼'];
+  for (let i = 0; i < 8; i++) {
+    const el = document.createElement('div');
+    el.className = 'flower';
+    el.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+    el.style.left = Math.random() * 90 + 'vw';
+    el.style.top = Math.random() * 90 + 'vh';
+    el.style.fontSize = (Math.random() * 12 + 16) + 'px';
+    el.style.animationDelay = (Math.random() * 10) + 's';
+    el.style.animationDuration = (Math.random() * 8 + 12) + 's';
+    document.body.appendChild(el);
+  }
+}
+
+// === Sparkles ===
+function createSparkles() {
+  for (let i = 0; i < 25; i++) {
+    const el = document.createElement('div');
+    el.className = 'sparkle';
+    el.style.left = Math.random() * 100 + 'vw';
+    el.style.top = Math.random() * 100 + 'vh';
+    el.style.animationDelay = (Math.random() * 3) + 's';
+    el.style.animationDuration = (Math.random() * 2 + 1.5) + 's';
+    el.style.width = el.style.height = (Math.random() * 3 + 2) + 'px';
+    document.body.appendChild(el);
+  }
+}
+
+// === Soft Warm Background Music ===
+let audioCtx = null;
+let isPlaying = false;
+let musicLoopId = null;
+
+function createMusic() {
+  audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  // Soft reverb-like convolver
+  playGentleMelody();
+}
+
+function playNote(freq, startTime, duration, vol = 0.08, type = 'sine') {
+  if (!audioCtx) return;
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = type;
+  osc.frequency.setValueAtTime(freq, startTime);
+  // Gentle fade in/out for warmth
+  const fade = Math.min(0.15, duration * 0.3);
+  gain.gain.setValueAtTime(0, startTime);
+  gain.gain.linearRampToValueAtTime(vol, startTime + fade);
+  gain.gain.setValueAtTime(vol, startTime + duration - fade);
+  gain.gain.linearRampToValueAtTime(0, startTime + duration);
+  osc.connect(gain);
+  gain.connect(audioCtx.destination);
+  osc.start(startTime);
+  osc.stop(startTime + duration + 0.05);
+}
+
+function playGentleMelody() {
+  if (!audioCtx || !isPlaying) return;
+
+  // Warm, gentle lullaby-style melody
+  // Slower tempo, soft dynamics
+  const beat = 0.55; // slow, gentle tempo
+
+  const melody = [
+    // 第一句：温柔开场
+    {f:523, d:1.0},  // C5
+    {f:440, d:0.5},  // A4
+    {f:392, d:0.5},  // G4
+    {f:440, d:1.0},  // A4
+    {f:392, d:0.5},  // G4
+    {f:349, d:0.5},  // F4
+    {f:330, d:1.5},  // E4
+    // 第二句：深情
+    {f:392, d:1.0},  // G4
+    {f:349, d:0.5},  // F4
+    {f:330, d:0.5},  // E4
+    {f:294, d:1.0},  // D4
+    {f:330, d:0.5},  // E4
+    {f:294, d:0.5},  // D4
+    {f:262, d:1.5},  // C4
+    // 第三句：温暖上行
+    {f:294, d:0.75}, // D4
+    {f:330, d:0.75}, // E4
+    {f:349, d:0.75}, // F4
+    {f:392, d:0.75}, // G4
+    {f:440, d:1.0},  // A4
+    {f:392, d:1.0},  // G4
+    // 第四句：轻轻回落
+    {f:349, d:0.75}, // F4
+    {f:330, d:0.75}, // E4
+    {f:294, d:0.75}, // D4
+    {f:262, d:0.75}, // C4
+    {f:262, d:2.0},  // C4 - 延长结尾
+    // 过渡：轻轻的装饰
+    {f:330, d:0.5},  // E4
+    {f:349, d:0.5},  // F4
+    {f:392, d:1.0},  // G4
+    {f:349, d:0.5},  // F4
+    {f:330, d:0.5},  // E4
+    {f:294, d:1.5},  // D4
+    {f:0, d:1.0},    // 静默间隔
+  ];
+
+  let time = audioCtx.currentTime + 0.2;
+
+  melody.forEach(note => {
+    if (note.f > 0) {
+      // Main melody - very soft
+      playNote(note.f, time, note.d * beat, 0.07, 'sine');
+      // Soft octave harmony - barely audible
+      playNote(note.f * 2, time, note.d * beat, 0.015, 'sine');
+      // Warm bass - gentle
+      playNote(note.f / 2, time, note.d * beat, 0.03, 'triangle');
+    }
+    time += note.d * beat;
+  });
+
+  const totalDuration = melody.reduce((sum, n) => sum + n.d * beat, 0);
+  if (isPlaying) {
+    musicLoopId = setTimeout(() => playGentleMelody(), totalDuration * 1000);
+  }
+}
+
+// Music button
+const btn = document.getElementById('musicBtn');
+btn.addEventListener('click', () => {
+  if (isPlaying) {
+    isPlaying = false;
+    if (musicLoopId) clearTimeout(musicLoopId);
+    if (audioCtx) { audioCtx.close(); audioCtx = null; }
+    btn.textContent = '🎵';
+    btn.classList.remove('playing');
+  } else {
+    isPlaying = true;
+    createMusic();
+    btn.textContent = '🎶';
+    btn.classList.add('playing');
+  }
+});
+
+// Init
+createConfetti();
+createHearts();
+createFlowers();
+createSparkles();
+
+// Gentle nudge to click music
+setTimeout(() => {
+  btn.style.transform = 'scale(1.15)';
+  setTimeout(() => btn.style.transform = '', 400);
+}, 2500);
+</script>
+</body>
+</html>
